@@ -24,8 +24,8 @@ jobs:
           pip install pytest pyinstaller
 
       - name: Run tests
-        run: pytest
-
+        run: python -m pytest
+        
       - name: Build executable
         run: pyinstaller --onefile app.py
 
